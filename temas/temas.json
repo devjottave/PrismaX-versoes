@@ -1,0 +1,44 @@
+[
+  {
+    "Nome": "Aurora",
+    "Descricao": "Mac escuro com verde-água e papel de parede que muda ao longo do dia",
+    "Autor": "devjotta",
+    "Arquivo": "aurora.prismax",
+    "CorDestaque": "Verde",
+    "ModoSistema": "Mac"
+  },
+  {
+    "Nome": "Pôr do sol",
+    "Descricao": "Mac claro com laranja e rosa, bem leve",
+    "Autor": "devjotta",
+    "Arquivo": "por-do-sol.prismax",
+    "CorDestaque": "Laranja",
+    "ModoSistema": "Mac"
+  },
+  {
+    "Nome": "Midnight Plasma",
+    "Descricao": "KDE Plasma escuro com roxo profundo",
+    "Autor": "devjotta",
+    "Arquivo": "midnight-plasma.prismax",
+    "CorDestaque": "Roxo",
+    "ModoSistema": "Linux",
+    "LinuxEstilo": "KDE"
+  },
+  {
+    "Nome": "Ubuntu Clássico",
+    "Descricao": "O laranja do Ubuntu com o dock na esquerda",
+    "Autor": "devjotta",
+    "Arquivo": "ubuntu-classico.prismax",
+    "CorDestaque": "Laranja",
+    "ModoSistema": "Linux",
+    "LinuxEstilo": "Ubuntu"
+  },
+  {
+    "Nome": "Windows Glass",
+    "Descricao": "Windows com dock flutuante de vidro, pílulas e relógio com data",
+    "Autor": "devjotta",
+    "Arquivo": "windows-glass.prismax",
+    "CorDestaque": "Azul",
+    "ModoSistema": "Windows"
+  }
+]

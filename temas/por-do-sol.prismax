@@ -1,0 +1,13 @@
+{
+  "PrismaXPerfil": 1,
+  "Nome": "Pôr do sol",
+  "Data": "2026-12-07T00:00:00",
+  "Config": {
+    "ModoSistema": "Mac",
+    "CorDestaque": "Laranja",
+    "ModoTema": "Claro",
+    "CorMenu": "Tema",
+    "DocaAmpliar": true,
+    "DocaTamanho": "Grande"
+  }
+}

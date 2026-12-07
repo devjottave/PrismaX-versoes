@@ -1,0 +1,15 @@
+{
+  "PrismaXPerfil": 1,
+  "Nome": "Aurora",
+  "Data": "2026-12-07T00:00:00",
+  "Config": {
+    "ModoSistema": "Mac",
+    "CorDestaque": "Verde",
+    "ModoTema": "Escuro",
+    "CorMenu": "#0B1F2A",
+    "DocaAmpliar": true,
+    "DocaTamanho": "Medio",
+    "PapelDinamico": "Gradientes",
+    "BarraClima": true
+  }
+}

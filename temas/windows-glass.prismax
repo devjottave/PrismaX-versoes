@@ -1,0 +1,15 @@
+{
+  "PrismaXPerfil": 1,
+  "Nome": "Windows Glass",
+  "Data": "2026-12-07T00:00:00",
+  "Config": {
+    "ModoSistema": "Windows",
+    "CorDestaque": "Azul",
+    "ModoTema": "Escuro",
+    "DockAtivo": true,
+    "DockCantos": "Pilula",
+    "DockDesfoque": true,
+    "IndicadorModelo": "Pilula",
+    "RelogioModelo": "HoraData"
+  }
+}
