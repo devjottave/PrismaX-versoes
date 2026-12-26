@@ -8,7 +8,6 @@
 
 ![Área de trabalho no estilo Mac, com dock e widgets](imagens/capa.webp)
 
-<p align="center"><sub>Ilustração feita para o portfólio.</sub></p>
 
 ## O que ele faz
 
